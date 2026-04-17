@@ -1,4 +1,4 @@
-package org.example.lab2_20223291.repository;
+package org.example.lab20223291.repository;
 
 import jakarta.transaction.Transactional;
 import org.example.lab2_20223291.entity.mascota;

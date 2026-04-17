@@ -1,4 +1,4 @@
-package org.example.lab2_20223291.controller;
+package org.example.lab20223291.controller;
 
 
 import org.example.lab2_20223291.entity.mascota;

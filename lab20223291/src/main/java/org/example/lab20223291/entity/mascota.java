@@ -1,4 +1,4 @@
-package org.example.lab2_20223291.entity;
+package org.example.lab20223291.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
