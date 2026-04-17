@@ -1,4 +1,4 @@
-package org.example.lab20223291.repository;
+package org.example.lab2_20223291.repository;
 
 import jakarta.transaction.Transactional;
 import org.example.lab2_20223291.entity.mascota;
@@ -45,6 +45,7 @@ public interface MascotaRepository extends JpaRepository<mascota,Integer> {
     @Query(nativeQuery = true, value = "UPDATE clinica_veterinaria.mascota SET nombre_dueno = ?1 WHERE id = ?2")
     void actualizarnombre_dueno_mascota(String dueno_mascota, int id);
 
+    // Para borrar:
 
 
 

@@ -1,4 +1,4 @@
-package org.example.lab20223291.controller;
+package org.example.lab2_20223291.controller;
 
 
 import org.example.lab2_20223291.entity.mascota;
@@ -23,6 +23,7 @@ public class MascotaController {
         this.mascotaController = mascotaController;
     }
 
+    // Listar Mascota
     @GetMapping(value = {"/list", ""})
     public String listarMascotas(Model model) {
 
@@ -45,20 +46,19 @@ public class MascotaController {
     }
 
     @GetMapping("/edit")
-    public String editarTransportista(Model model,
+    public String editarMascota(Model model,
                                       @RequestParam("id") int id) {
 
-        Optional<Shipper> optShipper = shipperRepository.findById(id);
+        Optional<mascota> optShipper = MascotaRepository.findById(id);
 
         if (optShipper.isPresent()) {
-            Shipper shipper = optShipper.get();
-            model.addAttribute("shipper", shipper);
-            return "shipper/editFrm";
+            Mascota mascota = optMascota.get();
+            model.addAttribute("mascota", mascota);
+            return "mascota/edit";
         } else {
-            return "redirect:/shipper/list";
+            return "redirect:/mascota/list";
         }
     }
-
 
 
 }
